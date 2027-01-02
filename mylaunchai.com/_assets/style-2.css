@@ -1,0 +1,1516 @@
+/****************************
+			共通
+*****************************/
+html {
+	    height:100%;
+}
+
+body {
+	font: 15px "ヒラギノ角ゴ Pro W3", "Hiragino Kaku Gothic Pro", "メイリオ", Meiryo, Osaka, "Helvetica", "Arial", "ＭＳ Ｐゴシック", "MS PGothic", sans-serif;
+	letter-spacing: 1px;
+	line-height: 1.7;
+	min-width: 1220px;
+	word-break: break-all;
+	background: #333;
+	padding-top: 10px;
+}
+
+a {
+	text-decoration: none;
+}
+
+a:link {/*未訪問のリンク*/
+	color: #000;
+}
+
+a:hover {
+	color: #000;
+}
+
+a:visited {
+	color: #000;
+}
+
+img {
+	vertical-align:bottom;
+	-ms-interpolation-mode: bicubic; //IE7以降で画像縮小による劣化に対して
+}
+
+/*Firefox用　hover時ピクセルずれ解消*/
+a:hover img, x:-moz-any-link { background: ;}
+a:hover img, x:-moz-any-link, x:default { background: ;}
+
+ul {
+	list-style: none;
+}
+
+h1 {
+
+}
+
+h2 {
+
+}
+
+.h2_style {
+
+}
+
+h3 {
+
+}
+
+.h3_style {
+	font-size: 30px;
+	line-height: 1.4;
+	letter-spacing: 3px;
+	border-bottom: 2px solid #000;
+}
+
+h4 {
+
+}
+
+h5 {
+
+}
+
+h6 {
+
+}
+
+p{
+	word-wrap: break-word;
+	color: #333;
+}
+
+strong {
+	font-weight: bold;
+}
+
+.left {
+	float: left;
+}
+
+.right {
+	float: right;
+}
+
+a img {
+	transition-duration: 500ms;
+}
+
+a img:hover {
+	opacity:0.6 !important;
+	filter: alpha(opacity=60);        /* ie lt 8 */
+	-ms-filter: "alpha(opacity=60)";  /* ie 8 */
+	-moz-opacity:0.6;                 /* FF lt 1.5, Netscape */
+	-khtml-opacity: 0.6;              /* Safari 1.x */
+	transition-duration: 500ms;
+    transition-property: all;
+    transition-timing-function: ease;
+	zoom:1;
+}
+
+.sp {
+	display: none;
+}
+
+
+
+
+/*key color*/
+.color01 {
+	color: #eb6da5;
+	background: #eb6da5;
+}
+
+.information .content_header,
+.color01_bd {
+	border-color: #eb6da5;
+}
+.menu-item-22:hover a {
+	color: #eb6da5;
+	border-color: #eb6da5;
+}
+
+.current_page_item.menu-item-22 a {
+	color: #eb6da5;
+	border-color: #eb6da5;
+}
+
+
+
+
+/*アニメ anime*/
+.color_anime {
+	color: #f8d849;
+	background: #f8d849;
+	border-color: #f8d849;
+}
+
+.anime .article_wrap h4,
+.anime .article_wrap h3,
+.color_anime_bd {
+	border-color: #f8d849;
+}
+
+.anime .article_wrap a:hover,
+.anime .article_wrap h2 {
+	color: #f8d849;
+}
+
+.menu-item-25:hover a,
+.sub_menu_wrap.anime .active a,
+.single-anime .menu-item-25 a,
+.tax-anime-cat .menu-item-25 a,
+.current-menu-item.menu-item-25 a {
+	color: #f8d849;
+	border-color: #f8d849;
+}
+
+.sub_menu_wrap.anime a:hover,
+li.anime .txt_wrap a:hover,
+.anime .post_txt:hover a,
+.anime .post_txt:hover p,
+.anime h2 a:hover,
+.anime .dataContent a:hover{
+	color: #f8d849;
+}
+.single-anime .content_header,
+.tax-anime-cat .content_header,
+.anime .content_header {
+	border-color: #f8d849;
+}
+
+
+/*レポート repoat*/
+.color_report {
+	color: #d662e8;
+	background: #d662e8;
+	border-color: #d662e8;
+}
+
+.report .article_wrap h4,
+.report .article_wrap h3,
+.color_report_bd {
+	border-color: #d662e8;
+}
+
+.report .article_wrap a:hover,
+.report .article_wrap h2 {
+	color: #d662e8;
+}
+
+.menu-item-26:hover a,
+.sub_menu_wrap.report .active a,
+.single-report .menu-item-26 a,
+.tax-report-cat .menu-item-26 a,
+.current-menu-item.menu-item-26 a {
+	color: #d662e8;
+	border-color: #d662e8;
+}
+
+.sub_menu_wrap.report a:hover,
+li.report .txt_wrap a:hover,
+.report .post_txt:hover a,
+.report .post_txt:hover p,
+.report h2 a:hover,
+.report .dataContent a:hover{
+	color: #d662e8;
+}
+.single-report .content_header,
+.tax-report-cat .content_header,
+.report .content_header {
+	border-color: #d662e8;
+}
+
+/*イベント情報 event*/
+.color_event {
+	color: #62e86e;
+	background: #62e86e;
+	border-color: #62e86e;
+}
+
+.event .article_wrap h4,
+.event .article_wrap h3,
+.color_event_bd {
+	border-color: #62e86e;
+}
+
+.event .article_wrap a:hover,
+.event .article_wrap h2 {
+	color: #62e86e;
+}
+
+.menu-item-27:hover a,
+.sub_menu_wrap.event .active a,
+.single-event .menu-item-27 a,
+.tax-event-cat .menu-item-27 a,
+.current-menu-item.menu-item-27 a {
+	color: #62e86e;
+	border-color: #62e86e;
+}
+
+.sub_menu_wrap.event a:hover,
+li.event .txt_wrap a:hover,
+.event .post_txt:hover a,
+.event .post_txt:hover p,
+.event h2 a:hover,
+.event .dataContent a:hover{
+	color: #62e86e;
+}
+.single-event .content_header,
+.tax-event-cat .content_header,
+.event .content_header {
+	border-color: #62e86e;
+}
+
+
+/*グッズ goods*/
+.color_goods {
+	color: #62e7e8;
+	background: #62e7e8;
+	border-color: #62e7e8;
+}
+
+.goods .article_wrap h4,
+.goods .article_wrap h3,
+.color_goods_bd {
+	border-color: #62e7e8;
+}
+
+.goods .article_wrap a:hover,
+.goods .article_wrap h2 {
+	color: #62e7e8;
+}
+
+.menu-item-28:hover a,
+.sub_menu_wrap.goods .active a,
+.single-goods .menu-item-28 a,
+.tax-goods-cat .menu-item-28 a,
+.current-menu-item.menu-item-28 a {
+	color: #62e7e8;
+	border-color: #62e7e8;
+}
+
+.sub_menu_wrap.goods a:hover,
+li.goods .txt_wrap a:hover,
+.goods .post_txt:hover a,
+.goods .post_txt:hover p,
+.goods h2 a:hover,
+.goods .dataContent a:hover{
+	color: #62e7e8;
+}
+.single-goods .content_header,
+.tax-goods-cat .content_header,
+.goods .content_header {
+	border-color: #62e7e8;
+}
+
+
+/*BD・DVD bd_dvd*/
+.color_bd_dvd {
+	color: #4ba3ed;
+	background: #4ba3ed;
+	border-color: #4ba3ed;
+}
+
+.bd_dvd .article_wrap h4,
+.bd_dvd .article_wrap h3,
+.color_bd_dvd_bd {
+	border-color: #4ba3ed;
+}
+
+.bd_dvd .article_wrap a:hover,
+.bd_dvd .article_wrap h2 {
+	color: #4ba3ed;
+}
+
+.menu-item-22:hover a,
+.sub_menu_wrap.bd_dvd .active a,
+.single-bd_dvd .menu-item-22 a,
+.tax-bd_dvd-cat .menu-item-22 a,
+.current-menu-item.menu-item-22 a {
+	color: #4ba3ed;
+	border-color: #4ba3ed;
+}
+
+.sub_menu_wrap.bd_dvd a:hover,
+li.bd_dvd .txt_wrap a:hover,
+.bd_dvd .post_txt:hover a,
+.bd_dvd .post_txt:hover p,
+.bd_dvd h2 a:hover,
+.bd_dvd .dataContent a:hover{
+	color: #4ba3ed;
+}
+.single-bd_dvd .content_header,
+.tax-bd_dvd-cat .content_header,
+.bd_dvd .content_header {
+	border-color: #4ba3ed;
+}
+
+
+/*音楽・CD music_cd*/
+.color_music_cd {
+	color: #616be8;
+	background: #616be8;
+	border-color: #616be8;
+}
+
+.music_cd .article_wrap h4,
+.music_cd .article_wrap h3,
+.color_music_cd_bd {
+	border-color: #616be8;
+}
+
+.music_cd .article_wrap a:hover,
+.music_cd .article_wrap h2 {
+	color: #616be8;
+}
+
+.menu-item-29:hover a,
+.sub_menu_wrap.music_cd .active a,
+.single-music_cd .menu-item-29 a,
+.tax-music_cd-cat .menu-item-29 a,
+.current-menu-item.menu-item-29 a {
+	color: #616be8;
+	border-color: #616be8;
+}
+
+.sub_menu_wrap.music_cd a:hover,
+li.music_cd .txt_wrap a:hover,
+.music_cd .post_txt:hover a,
+.music_cd .post_txt:hover p,
+.music_cd h2 a:hover,
+.music_cd .dataContent a:hover{
+	color: #616be8;
+}
+
+.single-music_cd .content_header,
+.tax-music_cd-cat .content_header,
+.music_cd .content_header {
+	border-color: #616be8;
+}
+
+
+/*ゲーム・アプリ game_app*/
+.color_game_app {
+	color: #eaa56d;
+	background: #eaa56d;
+	border-color: #eaa56d;
+}
+
+.game_app .article_wrap h4,
+.game_app .article_wrap h3,
+.color_game_app_bd {
+	border-color: #eaa56d;
+}
+
+.game_app .article_wrap a:hover,
+.game_app .article_wrap h2 {
+	color: #eaa56d;
+}
+
+.menu-item-30:hover a,
+.sub_menu_wrap.game_app .active a,
+.single-game_app .menu-item-30 a,
+.tax-game_app-cat .menu-item-30 a,
+.current-menu-item.menu-item-30 a {
+	color: #eaa56d;
+	border-color: #eaa56d;
+}
+
+.sub_menu_wrap.game_app a:hover,
+li.game_app .txt_wrap a:hover,
+.game_app .post_txt:hover a,
+.game_app .post_txt:hover p,
+.game_app h2 a:hover,
+.game_app .dataContent a:hover{
+	color: #eaa56d;
+}
+.single-game_app .content_header,
+.tax-game_app-cat .content_header,
+.game_app .content_header {
+	border-color: #eaa56d;
+}
+
+
+/*舞台・映画（実写） stage_movie*/
+.color_stage_movie {
+	color: #cdec83;
+	background: #cdec83;
+	border-color: #cdec83;
+}
+
+.stage_movie .article_wrap h4,
+.stage_movie .article_wrap h3,
+.color_stage_movie_bd {
+	border-color: #cdec83;
+}
+
+.stage_movie .article_wrap a:hover,
+.stage_movie .article_wrap h2 {
+	color: #cdec83;
+}
+
+.menu-item-31:hover a,
+.sub_menu_wrap.stage_movie .active a,
+.single-stage_movie .menu-item-31 a,
+.tax-stage_movie-cat .menu-item-31 a,
+.current-menu-item.menu-item-31 a {
+	color: #cdec83;
+	border-color: #cdec83;
+}
+
+.sub_menu_wrap.stage_movie a:hover,
+li.stage_movie .txt_wrap a:hover,
+.stage_movie .post_txt:hover a,
+.stage_movie .post_txt:hover p,
+.stage_movie h2 a:hover,
+.stage_movie .dataContent a:hover{
+	color: #cdec83;
+}
+.single-stage_movie .content_header,
+.tax-stage_movie-cat .content_header,
+.stage_movie .content_header {
+	border-color: #cdec83;
+}
+
+/*その他 other_content*/
+.color_other_content {
+	color: #e85f9a;
+	background: #e85f9a;
+	border-color: #e85f9a;
+}
+
+.other_content .article_wrap h4,
+.other_content .article_wrap h3,
+.color_other_content_bd {
+	border-color: #e85f9a;
+}
+
+.other_content .article_wrap a:hover,
+.other_content .article_wrap h2 {
+	color: #e85f9a;
+}
+
+.menu-item-32:hover a,
+.sub_menu_wrap.other_content .active a,
+.single-other_content .menu-item-32 a,
+.tax-other_content-cat .menu-item-32 a,
+.current-menu-item.menu-item-32 a {
+	color: #e85f9a;
+	border-color: #e85f9a;
+}
+
+.sub_menu_wrap.other_content a:hover,
+li.other_content .txt_wrap a:hover,
+.other_content .post_txt:hover a,
+.other_content .post_txt:hover p,
+.other_content h2 a:hover,
+.other_content .dataContent a:hover{
+	color: #e85f9a;
+}
+.single-other_content .content_header,
+.tax-other_content-cat .content_header,
+.other_content .content_header {
+	border-color: #e85f9a;
+}
+
+/*BLOG blog*/
+.color_blog {
+	color: #673a81;
+	background: #673a81;
+	border-color: #673a81;
+}
+
+.blog .article_wrap h4,
+.blog .article_wrap h3,
+.color_blog_bd {
+	border-color: #673a81;
+}
+
+.blog .article_wrap a:hover,
+.blog .article_wrap h2 {
+	color: #673a81;
+}
+
+.menu-item-32:hover a,
+.sub_menu_wrap.blog .active a,
+.single-blog .menu-item-32 a,
+.tax-blog-cat .menu-item-32 a,
+.current-menu-item.menu-item-32 a {
+	color: #673a81;
+	border-color: #673a81;
+}
+
+.sub_menu_wrap.blog a:hover,
+li.blog .txt_wrap a:hover,
+.blog .post_txt:hover a,
+.blog .post_txt:hover p,
+.blog h2 a:hover,
+.blog .dataContent a:hover{
+	color: #673a81;
+}
+.single-blog .content_header,
+.tax-blog-cat .content_header,
+.blog .content_header {
+	border-color: #673a81;
+}
+
+/*インタビュー interview*/
+.color_interview  {
+	color: #e86162;
+	background: #e86162;
+	border-color: #e86162;
+}
+
+.interview .article_wrap h4,
+.interview .article_wrap h3,
+.color_interview_bd {
+	border-color: #e86162;
+}
+
+.interview .article_wrap a:hover,
+.interview .article_wrap h2 {
+	color: #e86162;
+}
+
+.menu-item-24:hover a,
+.sub_menu_wrap.interview .active a,
+.single-interview .menu-item-24 a,
+.tax-interview-cat .menu-item-24 a,
+.current-menu-item.menu-item-24 a {
+	color: #e86162;
+	border-color: #e86162;
+}
+
+.sub_menu_wrap.interview a:hover,
+li.interview .txt_wrap a:hover,
+.interview .post_txt:hover a,
+.interview .post_txt:hover p,
+.interview h2 a:hover,
+.interview .dataContent a:hover{
+	color: #e86162;
+}
+
+.single-interview .content_header,
+.tax-interview-cat .content_header,
+.interview .content_header {
+	border-color: #e86162;
+}
+/* custom_tag */
+
+.tag_stage {
+	color: #000;
+	background: #000;
+	border-color: #000;
+}
+.tag .content_header {
+	border-color: #000;
+}
+
+.tag .sub_menu{
+	background: #000;
+}
+.tag .sub_menu_wrap{
+	height: 45px;
+}
+
+#conteiner {
+	width: 100%;
+	height: auto;
+	margin: 0 auto;
+	background: #f5f5f5;
+	padding-top: 25px;
+}
+
+
+/****************************
+			header
+*****************************/
+
+.hero {
+	margin-bottom: 5px;
+}
+.lower .hero {
+	margin-bottom: 30px;
+}
+
+.home .hero {
+	width: 1220px;
+	margin-left: auto;
+	margin-right: auto;
+}
+
+
+body.lower .pcHeader.scrollheader,
+.scrollheader{
+	display: none;
+	width: 100%!important;
+}
+body.lower .pcHeader.scrollheader .scrollheaderinner,
+.scrollheaderinner{
+     width: 1220px;
+     margin: 0 auto;
+     padding: 25px 0;
+     position: relative;
+}
+.scrollheaderinner .btnGmenu{
+      float: right;
+}
+.scrollheader.fixed{
+	/* display: block; */
+	position: fixed;
+	z-index: 100;
+	top: 0;
+	left: 0;
+	background: #f5f5f5;
+	box-shadow: 0 3px 10px rgba(0,0,0,0.4);
+	opacity: 1;
+}
+.home .heroInner {
+	width: 950px;
+	float: right;
+}
+
+.home.paged .heroInner {
+	width: 1200px;
+	float: none;
+	margin: 0 auto;
+}
+
+.heroSlider {
+/*
+	width: 840px;
+	height: 400px;
+*/
+	width: 685px;
+	height: 326px;
+	float: left;
+	background-color: #aaa;
+}
+
+.heroSlider .bxslider li img {
+	max-height: 100%;
+}
+
+/*
+.pcHeader {
+	float: right;
+}
+*/
+
+.pcHeader .btnGmenu,
+.pcHeader .btnSearch {
+	text-align: center;
+	margin-bottom: 30px;
+}
+
+/* トップ1ページ目：検索ボタンをハンバーガーの横に並べる */
+.pcHeader .hdBtns {
+	display: -webkit-box;
+	display: -ms-flexbox;
+	display: flex;
+	-webkit-box-align: center;
+	-ms-flex-align: center;
+	align-items: center;
+	-webkit-box-pack: end;
+	-ms-flex-pack: end;
+	justify-content: flex-end;
+	margin-bottom: 30px;
+}
+
+.pcHeader .hdBtns .btnSearch {
+	margin-right: 10px;
+}
+
+.pcHeader .hdBtns .btnGmenu,
+.pcHeader .hdBtns .btnSearch {
+	margin-bottom: 0;
+}
+
+.pcHeader .btnGmenu.fixed{
+	position: fixed;
+	z-index: 100;
+	margin-left: 15px;
+}
+.paged .pcHeader .btnGmenu.fixed,
+.lower .pcHeader .btnGmenu.fixed{
+	right: 50%;
+	margin-right: -609px;
+}
+.pcHeader .btnGmenu img {
+	width: 50px;
+}
+
+.pcHeader .btnSearch a {
+	display: inline-block;
+	width: 50px;
+	height: 40px;
+	background-image: url(https://www.pashplus.jp/wp-content/themes/pash2018/images/btnSearch.png);
+	background-repeat: no-repeat;
+	background-position: center;
+	background-size: 38px;
+	-webkit-transition: 0.2s;
+	-o-transition: 0.2s;
+	transition: 0.2s;
+}
+
+.pcHeader .btnSearch a:hover {
+	opacity: 0.8;
+}
+
+.btnLang li {
+	font-size: 15px;
+	text-align: center;
+}
+
+.btnLang li:first-child {
+	position: relative;
+	margin-bottom: 35px;
+}
+
+.btnLang li:first-child:after {
+	content: "";
+	width: 40px;
+	height: 1px;
+	position: absolute;
+	left: 0;
+	right: 0;
+	bottom: -20px;
+	background-color: #949494;
+	margin: auto;
+}
+
+.btnLang a {
+	-webkit-transition: 0.2s;
+	-o-transition: 0.2s;
+	transition: 0.2s;
+}
+
+.btnLang .ja a {
+	color: #eb6aa4;
+	text-decoration: underline;
+}
+
+.btnLang a:hover {
+	color: #eb6aa4;
+	text-decoration: underline;
+}
+
+
+.pcGmenu {
+	width: 100%;
+	position: fixed;
+	top: 0;
+	left: 0;
+	z-index: 999999;
+	background: rgba(0,0,0,0.7);
+	display: none;
+	-webkit-transition:.4s;
+	-moz-transition: .4s;
+	-ms-transition: .4s;
+	-o-transition: .4s;
+}
+
+.pcGmenuInner {
+	width: 1220px;
+	position: relative;
+	padding: 40px 0 100px;
+	margin-left: auto;
+	margin-right: auto;
+}
+
+.btn_clsGmenu {
+	position: absolute;
+	top: 36px;
+	right: 14px;
+}
+
+.btn_clsGmenu a {
+	display: block;
+	width: 50px;
+	height: 50px;
+	background-image: url(https://www.pashplus.jp/wp-content/themes/pash2018/images/btn_clsGmenu.png);
+	background-repeat: no-repeat;
+	background-position: center;
+	background-size: 23px;
+}
+
+.pcGmenu .snsBtns {
+	font-size: 0;
+	margin-bottom: 70px;
+}
+
+.pcGmenu .snsBtns li {
+	display: inline-block;
+}
+
+.pcGmenu .snsBtns li:first-child {
+	margin-right: 25px;
+}
+
+.pcGmenu .snsBtns li img {
+	width: 35px;
+}
+
+.pcGmenu .gNav ul {
+	display: -webkit-flex;
+	display: -moz-flex;
+	display: -ms-flex;
+	display: -o-flex;
+	display: flex;
+	flex-wrap: wrap;
+}
+
+.pcGmenu .gNav ul li {
+	width: 33.3333%;
+	margin-bottom: 50px;
+}
+
+.pcGmenu .gNav ul li:nth-last-child(-n+2) {
+	margin-bottom: 0;
+}
+
+.pcGmenu .gNav ul li a {
+	display: block;
+	font-size: 20px;
+	color: #fff;
+	width: 340px;
+	background-repeat: no-repeat;
+	background-position: left center;
+	padding-left: 35px;
+	border-bottom: 1px solid #fff;
+	-webkit-transition: 0.2s;
+	-o-transition: 0.2s;
+	transition: 0.2s;
+}
+/* 旧 */
+/* .pcGmenu .gNav ul .anime a { background-image: url(https://www.pashplus.jp/wp-content/themes/pash2018/images/shp_star2.png); background-size: 25px; }
+.pcGmenu .gNav ul .voice_actor a { background-image: url(https://www.pashplus.jp/wp-content/themes/pash2018/images/shp_mic.png); background-size: 20px; }
+.pcGmenu .gNav ul .event a { background-image: url(https://www.pashplus.jp/wp-content/themes/pash2018/images/shp_calendar.png); background-size: 20px; }
+.pcGmenu .gNav ul .bd_dvd a { background-image: url(https://www.pashplus.jp/wp-content/themes/pash2018/images/shp_cd.png); background-size: 22px; background-position: left 4px; }
+.pcGmenu .gNav ul .goods a { background-image: url(https://www.pashplus.jp/wp-content/themes/pash2018/images/shp_bag.png); background-size: 20px; }
+.pcGmenu .gNav ul .game a { background-image: url(https://www.pashplus.jp/wp-content/themes/pash2018/images/shp_game.png); background-size: 26px; background-position: left 7px; }
+
+.pcGmenu .gNav ul .anime a:hover { color: #fdd22b; border-color: #fdd22b; }
+.pcGmenu .gNav ul .voice_actor a:hover { color: #d662e8; border-color: #d662e8; }
+.pcGmenu .gNav ul .event a:hover { color: #6deb79; border-color: #6deb79; }
+.pcGmenu .gNav ul .bd_dvd a:hover { color: #4ba3ed; border-color: #4ba3ed; }
+.pcGmenu .gNav ul .goods a:hover { color: #6deaeb; border-color: #6deaeb; }
+.pcGmenu .gNav ul .game a:hover { color: #edaf78; border-color: #edaf78; } */
+
+/* 新 */
+.pcGmenu .gNav ul .anime a { background-image: url('https://www.pashplus.jp/wp-content/themes/pash2018/images/anime_icon.png'); background-size: 25px ; }
+.pcGmenu .gNav ul .report a { background-image: url('https://www.pashplus.jp/wp-content/themes/pash2018/images/report_icon.png'); background-size: 25px; }
+.pcGmenu .gNav ul .event a { background-image: url('https://www.pashplus.jp/wp-content/themes/pash2018/images/event_icon.png'); background-size: 25px; }
+.pcGmenu .gNav ul .goods a { background-image: url('https://www.pashplus.jp/wp-content/themes/pash2018/images/goods_icon.png'); background-size: 25px; }
+.pcGmenu .gNav ul .bd_dvd a { background-image: url('https://www.pashplus.jp/wp-content/themes/pash2018/images/bdvd_icon.png'); background-size: 25px; }
+.pcGmenu .gNav ul .music_cd a { background-image: url('https://www.pashplus.jp/wp-content/themes/pash2018/images/music_icon.png'); background-size: 25px; }
+.pcGmenu .gNav ul .game_app a { background-image: url('https://www.pashplus.jp/wp-content/themes/pash2018/images/game_icon.png'); background-size: 25px; }
+.pcGmenu .gNav ul .stage_movie a { background-image: url('https://www.pashplus.jp/wp-content/themes/pash2018/images/movie_icon.png'); background-size: 25px; }
+.pcGmenu .gNav ul .other_content a { background-image: url('https://www.pashplus.jp/wp-content/themes/pash2018/images/other_icon.png'); background-size: 25px; }
+.pcGmenu .gNav ul .blog a { background-image: url('https://www.pashplus.jp/wp-content/themes/pash2018/images/blog_icon.png'); background-size: 25px; }
+.pcGmenu .gNav ul .interview a { background-image: url('https://www.pashplus.jp/wp-content/themes/pash2018/images/interview_icon.png'); background-size: 25px; }
+
+.pcGmenu .gNav ul .anime a:hover { color: #f8d849; border-color: #f8d849;}
+.pcGmenu .gNav ul .report a:hover { color: #d662e8; border-color: #d662e8; }
+.pcGmenu .gNav ul .event a:hover { color: #62e86e; border-color: #62e86e; }
+.pcGmenu .gNav ul .goods a:hover { color: #62e7e8; border-color: #62e7e8; }
+.pcGmenu .gNav ul .bd_dvd a:hover { color: #4ba3ed; border-color: #4ba3ed; }
+.pcGmenu .gNav ul .music_cd a:hover { color: #616be8; border-color: #616be8; }
+.pcGmenu .gNav ul .game_app a:hover { color: #eaa56d; border-color: #eaa56d; }
+.pcGmenu .gNav ul .stage_movie a:hover { color: #cdec83; border-color: #cdec83; }
+.pcGmenu .gNav ul .other_content a:hover { color: #e85f9a; border-color: #e85f9a; }
+.pcGmenu .gNav ul .blog a:hover { color: #673a81; border-color: #673a81; }
+.pcGmenu .gNav ul .interview a:hover { color: #e86162; border-color: #e86162; }
+
+.pcSearchBox {
+	width: 100%;
+	position: fixed;
+	top: 0;
+	left: 0;
+	z-index: 999999;
+	background: rgba(0,0,0,0.7);
+	padding-top: 45px;
+	padding-bottom: 25px;
+	display: none;
+}
+
+.pcSearchBox .boxInner {
+	width: 1220px;
+	margin-left: auto;
+	margin-right: auto;
+}
+
+/* 20260928 検索窓を閉じるボタン（画像はハンバーガーメニューのものを流用） */
+.pcSearchBox .btn_clsSearch {
+	position: absolute;
+	top: 10px;
+	right: 14px;
+}
+
+.pcSearchBox .btn_clsSearch a {
+	display: block;
+	width: 50px;
+	height: 50px;
+	background-image: url(https://www.pashplus.jp/wp-content/themes/pash2018/images/btn_clsGmenu.png);
+	background-repeat: no-repeat;
+	background-position: center;
+	background-size: 23px;
+}
+
+.pcSearchBox .boxInner .wrap_form {
+	width: 950px;
+	float: right;
+}
+
+.pcSearchBox .inp_txt {
+	font-size: 16px;
+	width: 700px;
+	padding: 10px;
+	border: 0;
+}
+
+.pcSearchBox .inp_sub {
+	font-size: 15px;
+	line-height: 32px;
+	letter-spacing: 0.25em;
+	color: #fff;
+	background-color: transparent;
+	border: 0;
+	background-image: url(https://www.pashplus.jp/wp-content/themes/pash2018/images/btnSearch.png);
+	background-repeat: no-repeat;
+	background-position: right center;
+	background-size: 30px;
+	padding-right: 45px;
+	cursor: pointer;
+}
+
+.scrollheader.pcHeader .h_logo{
+	float: left;
+	margin-bottom: 0;
+}
+
+body.lower .pcHeader,
+.paged .pcHeader{
+	float: none;
+	width: 1220px;
+	margin-left: auto;
+	margin-right: auto;
+}
+
+.scrollheader.pcHeader .btnGmenu,
+.paged .pcHeader .btnGmenu,
+body.lower .pcHeader .btnGmenu,
+.hdSearchBox,
+.scrollheader.pcHeader .btnLang,
+.paged .pcHeader .btnLang,
+body.lower .pcHeader .btnLang {
+	float: right;
+	margin-right: 30px;
+}
+
+.scrollheader .btn_clsGmenu,
+.paged .btn_clsGmenu,
+body.lower .btn_clsGmenu {
+	right: 0;
+}
+
+.scrollheader .btnGmenu,
+.paged .pcHeader .btnGmenu,
+body.lower .pcHeader .btnGmenu {
+	margin-right: 0;
+	margin-bottom: 0;
+}
+
+.scrollheader .btnLang,
+.paged .pcHeader .btnLang,
+body.lower .pcHeader .btnLang {
+	margin-top: 15px;
+}
+
+.scrollheader.pcHeader .btnLang li,
+.paged .pcHeader .btnLang li,
+body.lower .pcHeader .btnLang li {
+	float: left;
+}
+
+.scrollheader.pcHeader .btnLang li:first-child,
+.paged .pcHeader .btnLang li:first-child,
+body.lower .pcHeader .btnLang li:first-child {
+	margin-right: 20px;
+	margin-bottom: 0;
+}
+
+.scrollheader.pcHeader .btnLang li:first-child:after,
+.paged .pcHeader .btnLang li:first-child:after,
+body.lower .pcHeader .btnLang li:first-child:after {
+	content: none;
+}
+
+.hdSearchBox {
+	line-height: 1;
+	width: 640px;
+	height: 40px;
+	position: relative;
+	padding-right: 140px;
+	margin-top: 6px;
+}
+
+.hdSearchBox .inp_txt {
+	font-size: 18px;
+	width: 100%;
+	height: inherit;
+	padding-top: 0;
+	padding-bottom: 0;
+	padding-left: 10px;
+	padding-right: 10px;
+	-webkit-appearance: none;
+	-moz-appearance: textfield;
+	appearance: none;
+	border: 0;
+	border-radius: 0;
+	outline: 0;
+	-webkit-box-sizing: border-box;
+	-moz-box-sizing: border-box;
+	box-sizing: border-box;
+	-webkit-box-shadow: inset 1px 1px 3px rgba(0,0,0,0.2);
+	box-shadow: inset 1px 1px 3px rgba(0,0,0,0.2);
+}
+
+.hdSearchBox .inp_sub {
+	font-size: 12px;
+	letter-spacing: 0.5em;
+	text-align: left;
+	color: #9b9b9b;
+	width: 140px;
+	height: inherit;
+	position: absolute;
+	top: 0;
+	right: 0;
+	background-color: transparent;
+	background-image: url(https://www.pashplus.jp/wp-content/themes/pash2018/images/btnSearch.png);
+	background-repeat: no-repeat;
+	background-position: 105px center;
+	background-size: 30px;
+	-webkit-appearance: none;
+	-moz-appearance: none;
+	appearance: none;
+	border-radius: 0;
+	border: 0;
+	cursor: pointer;
+	outline: 0;
+}
+
+
+.h_logo {
+	width: 225px;
+	height: auto;
+	margin-bottom: 30px;
+	position: relative;
+	-webkit-transition:.4s;
+	-moz-transition: .4s;
+	-ms-transition: .4s;
+	-o-transition: .4s;
+	transition: .4s;
+}
+
+.h_logo.active { z-index: 9999999999; }
+
+.h_logo img {
+	width: 100%;
+	height: auto;
+}
+
+.h_logo.fixed{
+	position: fixed;
+	width: 225px;
+	z-index: 100;
+}
+
+.paged .pcHeader .h_logo,
+body.lower .pcHeader .h_logo {
+	width: auto;
+	float: left;
+	margin-bottom: 0;
+	width: 225px;
+}
+
+.paged .pcHeader .h_logo img,
+body.lower .pcHeader .h_logo img {
+	width: 225px;
+}
+
+.paged #sidebar1 .h_logo,
+body.lower #sidebar1 .h_logo {
+	display: none;
+}
+
+
+
+/****************************
+			search
+*****************************/
+.header_hedding_wrap #searchform {
+	float: right;
+	margin-left: 15px;
+	position: relative;
+}
+
+
+#searchform input[type=text] {
+	width: 105px;
+	padding-left: 25px;
+	line-height: 20px;
+	letter-spacing: 0px;
+	background: #f5f5f5;
+	border: 1px solid #ccc;
+}
+
+#searchform input[type=submit] {
+	background: url("https://www.pashplus.jp/wp-content/themes/pash2018/images/common/icon_search.png") left top no-repeat;
+	background-color: transparent;
+	position: absolute;
+	width: 14px;
+	height: 14px;
+	border:none;
+	left: 6px;
+	top: 7px;
+}
+
+
+/****************************
+			nav
+*****************************/
+.globalnavi_header{
+	font-size: 16px;
+}
+
+.globalnavi_header ul {
+	overflow: hidden;
+}
+
+.globalnavi_header li {
+	margin: 0;
+	padding: 0px;
+	float: left;
+	border-left: 1px solid #ccc;
+}
+
+.globalnavi_header li.menu-item-32 {
+	border-right: 1px solid #ccc;
+}
+
+.globalnavi_header a {
+	display: block;
+	width: auto;
+	height: auto;
+	padding: 0 18px 0 18px;
+	font-size: 13px;
+	color: #333333;
+	border-bottom: 5px solid #333333;
+	transition-duration: 500ms;
+}
+
+.globalnavi_header a:hover {
+	transition-duration: 300ms;
+    transition-property: all;
+    transition-timing-function: ease;
+}
+
+/****************************
+			content
+*****************************/
+#content {
+	width: 100%;
+	height: auto;
+	margin: 0;
+	padding: 0;
+	background: #f5f5f5;
+}
+
+.content_wrap {
+	width: 1220px;
+	height: auto;
+	margin: 0 auto 100px;
+	/*overflow: hidden;*/
+	background: #f5f5f5;
+	min-height: 1px;
+}
+
+.content_wrap:after {
+  content: ".";
+  display: block;
+  clear: both;
+  height: 0;
+  visibility: hidden;
+}
+
+/****************************
+			footer
+*****************************/
+#footer {
+	width: 100%;
+	height: auto;
+	padding: 0;
+	background: #333333;
+}
+
+.footer_wrap {
+	width: 1220px;
+	height: auto;
+	margin: 0 auto;
+}
+
+.footer_lower {
+	clear: both;
+	overflow: hidden;
+	position: relative;
+
+}
+
+.footer_wrap::after {
+	content:"";
+}
+
+.f_logo {
+	float: left;
+	width: 172px;
+	height: auto;
+	margin: 25px 0 0;
+}
+
+.f_logo img {
+	width: 100%;
+	height: auto;
+}
+
+.copyright {
+	display: block;
+	width: 1220px;
+	text-align: right;
+	font-size: 12px;
+	letter-spacing: 0.1em;
+	color: #fff;
+	margin-top: 24px;
+	margin-left: auto;
+	margin-right: auto;
+	margin-bottom: 25px;
+}
+
+.home .copyright {
+	margin-top: -24px;
+	margin-bottom: 0;
+}
+
+.copyright.home {
+	position: absolute;
+	bottom: 0;
+	right: 0;
+	float: none;
+}
+
+
+
+/****************************
+		footer_nav
+*****************************/
+.globalnavi_footer {
+	padding: 55px 0 0 0;
+	float: right;
+}
+
+.globalnavi_footer ul {
+	overflow: hidden;
+}
+
+.globalnavi_footer li {
+	float: left;
+	padding: 0 7px;
+	line-height: 17px;
+}
+
+.globalnavi_footer li a {
+	font-size: 15px;
+	letter-spacing: 0.1em;
+	color: #fff;
+}
+
+.globalnavi_footer li a:hover {
+	text-decoration: underline;
+}
+
+/****************************
+		footer_relation
+*****************************/
+.relation_site {
+	margin-top: 25px;
+	clear: both;
+}
+
+.relation_site .relation_title {
+	font-size: 13px;
+	border-left: 4px solid #ccc;
+	padding-left: 7px;
+	margin-bottom: 10px;
+	line-height: 1;
+	color: #fff;
+}
+
+.relation_site ul li {
+	font-size: 11px;
+	display: inline-block;
+	padding: 0 7px;
+	line-height: 1;
+}
+
+.relation_site ul li:first-child {
+	padding-left: 0;
+}
+
+.relation_site a {
+	color: #fff;
+}
+
+.relation_site a:hover {
+	text-decoration: underline;
+}
+
+.tag_area{
+	margin-top: 18px;
+	padding: 0 0 0 33px;
+}
+
+.tag_area >p{
+	float: left;
+	width: 87px;
+	font-weight: bold;
+	font-size: 14px;
+}
+.tag_area >div{
+	float: left;
+	width: 605px;
+}
+
+.tag_area span{
+	display: inline-block;
+
+}
+.article_wrap .tag_area a{
+	font-size: 14px;
+	color: #0f52b3;
+	font-weight: bold;
+	display: inline-block;
+	padding-left: 23px;
+	margin-right: 14px;
+	text-decoration: none;
+	background: url('https://www.pashplus.jp/wp-content/themes/pash2018/images/ico_tag.png')no-repeat left;
+}
+
+
+/****************************
+		title
+*****************************/
+
+.title1 {
+	font-size: 18px;
+	font-style: italic;
+
+
+
+
+	color: #fff;
+	background-color: #eb6aa4;
+	background-repeat: no-repeat;
+	background-position: 10px center;
+	padding-top: 2px;
+	padding-bottom: 2px;
+	padding-left: 40px;
+	margin-bottom: 20px;
+}
+
+.title1.v1 {
+	background-image: url(https://www.pashplus.jp/wp-content/themes/pash2018/images/shp_megah.png);
+	background-size: 20px;
+}
+
+.title1.v2 {
+	background-image: url(https://www.pashplus.jp/wp-content/themes/pash2018/images/shp_star.png);
+	background-size: 15px;
+}
+
+/****************************
+		wp-pagenavi
+*****************************/
+
+.wp-pagenavi{
+	width: 100%;
+	height: auto;
+	text-align: center;
+	margin-bottom: 20px;
+	vertical-align: middle;
+	clear: both;
+}
+
+.wp-pagenavi span,
+.wp-pagenavi a{
+	display: inline-block;
+	margin: 0 2px;
+	font-size: 16px;
+	color: #eb6aa4;
+	border: 2px solid rgba(255,255,255,.0);
+	font-weight: bold;
+	padding: 3px 5px;
+	line-height: 1;
+	-webkit-transition:.4s;
+	-moz-transition: .4s;
+	-ms-transition: .4s;
+	-o-transition: .4s;
+	transition: .4s;
+}
+.wp-pagenavi .extend{
+	letter-spacing: -4px;
+	font-size: 10px;
+	border: none;}
+.wp-pagenavi span.current{
+	background: #eb6aa4;
+	color: #fff;
+}
+.wp-pagenavi a:hover{
+	background: #eb6aa4;
+	color: #fff;
+}
+
+
+
+/****************************
+		利用規約ページ用
+*****************************/
+.article_wrap .terms-content ol.paren-list {
+  counter-reset: paren-item;
+  list-style: none !important;
+  margin: 0 0 15px 0.5em !important;
+  padding-left: 0 !important;
+}
+
+.article_wrap .terms-content ol.paren-list > li {
+  counter-increment: paren-item;
+  list-style: none !important;
+  background: none !important;
+
+  display: grid;
+  grid-template-columns: max-content 1fr;
+  column-gap: 0.4em;
+  align-items: start;
+
+  padding-left: 0 !important;
+  text-indent: 0 !important;
+}
+
+.article_wrap .terms-content ol.paren-list > li::before {
+  content: "(" counter(paren-item) ")";
+  white-space: nowrap;
+}
